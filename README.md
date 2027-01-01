@@ -309,7 +309,7 @@ pii-LOCAL-app/
 
 ## 📄 License & Disclaimer
 
-This tool is provided as-is for research and educational purposes. Users are responsible for:
+This tool is provided as-is for research and educational purposes under the CC BY-NC 4.0 license. Users are responsible for:
 - Compliance with applicable privacy laws and regulations
 - Validation of de-identification results
 - Proper training and authorization for data handling
