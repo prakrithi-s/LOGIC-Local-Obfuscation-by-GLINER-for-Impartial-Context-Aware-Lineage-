@@ -97,7 +97,7 @@ Users can:
 
 ### Minimum Requirements
 - **Operating System**: Windows 10+, macOS 10.14+, or Linux Ubuntu 18.04+
-- **Python**: Version 3.7 or higher
+- **Python**: Version 3.8 or higher
 - **RAM**: 8GB minimum (16GB recommended for large documents)
 - **Storage**: 3GB free space (for model download and processing)
 - **Internet**: Required only for initial setup and model download
@@ -309,7 +309,7 @@ pii-LOCAL-app/
 
 ## 📄 License & Disclaimer
 
-This tool is provided as-is for research and educational purposes. Users are responsible for:
+This tool is provided as-is for research and educational purposes under the CC BY-NC 4.0 license. Users are responsible for:
 - Compliance with applicable privacy laws and regulations
 - Validation of de-identification results
 - Proper training and authorization for data handling
@@ -320,6 +320,6 @@ This tool is provided as-is for research and educational purposes. Users are res
 ---
 
 **Version**: 1.0
-**Last Updated**: September 2024
+**Last Updated**: December 2026
 **Model**: Lekhansh/modern-gliner-large-mednotes-deidentifier
 **Framework**: Flask + GLiNER + PyTorch
